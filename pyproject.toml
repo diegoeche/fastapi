@@ -5,14 +5,22 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+    "alembic>=1.13.1",
     "asyncpg>=0.30.0",
+    "email-validator>=2.1.1",
     "fastapi>=0.116.1",
     "httpx>=0.28.1",
+    "pydantic>=2.6.4",
     "pytest>=8.4.1",
+    "pytest-asyncio>=0.25.0",
     "pytest-dotenv>=0.5.2",
+    "sqlalchemy>=2.0.28",
     "uvicorn[standard]>=0.35.0",
     "python-dotenv>=1.0.0",
+    "psycopg2-binary>=2.9.10",
 ]
 
 [tool.pytest.ini_options]
 env_files = [".env.tests"]
+asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "session"
